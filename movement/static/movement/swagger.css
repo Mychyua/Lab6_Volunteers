@@ -1,0 +1,53 @@
+body {
+  background: var(--color-paper);
+  font-family: var(--font-sans);
+  margin: 0 auto;
+  max-width: 1120px;
+}
+
+.guide {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 28px 20px 18px;
+  color: var(--color-ink-soft);
+  border-bottom: 1px solid var(--color-border-strong);
+  font-size: var(--text-sm);
+}
+
+.guide a, .swagger-ui .info a { color: var(--color-accent-hover); }
+.swagger-ui .info { margin: 32px 0 16px; }
+.swagger-ui .info .title {
+  font: 500 var(--text-3xl)/1.15 var(--font-display);
+  color: var(--color-ink);
+  overflow-wrap: anywhere;
+}
+.swagger-ui .info p { font: 1rem/1.55 var(--font-sans); }
+.swagger-ui .scheme-container {
+  background: var(--color-cream);
+  box-shadow: none;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 15px 0;
+  margin: 0 20px 24px;
+}
+.swagger-ui .btn.authorize {
+  background: var(--color-accent-hover);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 10px 20px;
+}
+.swagger-ui .btn.authorize svg { fill: white; }
+.swagger-ui .opblock-tag {
+  font: 600 1.25rem var(--font-sans);
+  color: var(--color-ink);
+  border-color: var(--color-border-strong);
+}
+.swagger-ui .opblock { border-radius: var(--radius-sm); box-shadow: none; }
+@media (max-width: 600px) {
+  .swagger-ui .info .title { font-size: 1.7rem; }
+  .swagger-ui .opblock .opblock-summary-path { overflow-wrap: anywhere; }
+  .swagger-ui .opblock .opblock-summary { flex-wrap: wrap; }
+}

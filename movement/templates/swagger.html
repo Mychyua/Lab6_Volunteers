@@ -1,0 +1,16 @@
+{% extends "drf_spectacular/swagger_ui.html" %}
+{% load static %}
+
+{% block head %}
+  {{ block.super }}
+  <link rel="stylesheet" href="{% static 'movement/variables.css' %}">
+  <link rel="stylesheet" href="{% static 'movement/swagger.css' %}">
+{% endblock %}
+
+{% block body %}
+  <header class="guide">
+    <strong>Лабораторная работа № 6</strong>
+    <a href="/api/schema/" download>Скачать OpenAPI ↓</a>
+  </header>
+  {{ block.super }}
+{% endblock %}
